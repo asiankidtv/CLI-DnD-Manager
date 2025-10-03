@@ -1,0 +1,23 @@
+Dungeons and Dragons/Tabletop RPG Manager:
+
+Commands:
+- roll n=type of dice to row (D6, D12, etc.)
+    - Rolls a dice.
+- characters
+    - Returns a list of all the current players and their class.
+- create
+    - Creates a new character (characters are saved and can be found in players.csv)
+- character_name
+    - Returns info about the selected character.
+- exit
+    - Closes the program.
+
+Character Edit Commands:
+- dmg/damage
+    - Takes away health from selected character.
+- heal
+    - Adds health to the selected character.
+- additem
+    - Adds item to character's inventory.
+- removeitem
+    - Removes item from character's inventory.
